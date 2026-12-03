@@ -147,6 +147,11 @@
     z-index: 1;
 }
 
+.profile_image:hover {
+    transform: scale(1.05);
+    transition: all 0.3s ease-in-out;
+}
+
 /* Neon Border */
 .profile_image_overlay {
     width: 217px;
@@ -208,9 +213,16 @@ hr {
 .social_links {
     display: flex;
     justify-content: center;
+    gap: 20px;
     padding: 30px 0;
     width: 100%;
     height: fit-content;
+}
+
+.social_links p {
+    color: #fff;
+    font-size: 20px;
+    padding-top: 10px;
 }
 
 .social_links a {
@@ -219,4 +231,451 @@ hr {
     font-size: 40px;
     margin-right: 20px;
     transition: all 0.3s ease-in-out;
+}
+
+.social_links a:hover {
+    color: #6124ed;
+    transform: scale(1.2);
+}
+
+
+/* ===== Profile Content Card ===== */
+.profile_content_card {
+    width: 950px;
+    height: 600px;
+    padding: 10px 30px;
+    background:  #090d2c;
+    border-radius: 20px;
+}
+
+/* Name Heading */
+.name_heading {
+    display: inline-block;
+    padding: 0 10px;
+    width: 100%;
+    height: fit-content;
+}
+
+.name_heading h2 {
+    color: #fff;
+    font-size: 60px;
+    font-weight: 800;
+    margin-bottom: 10px;
+}
+
+.name_heading span {
+    background: linear-gradient(90deg, #00dbde, #fc00ff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* Prefered Role */
+.role {
+    display: inline-block;
+    height: fit-content;
+    padding: 0 10px;
+}
+
+.role_text {
+    color: white;
+    font-size: 25px;
+    font-weight: 500;
+    letter-spacing: 4px;
+    border-right: 5px solid white;
+    width: 100%;
+    white-space: nowrap;
+    overflow: hidden;
+    animation: typing 3s steps(30, end), blink-cursor 0.4s step-end infinite alternate;
+}
+
+/* Typing Animation */
+@keyframes typing {
+    from { width: 0; }
+    to { width: 100%; }
+}
+
+/* Blinking Caret Animation */
+@keyframes blink-cursor {
+    from, to { border-color: transparent; }
+    50% { border-color: white; }
+}
+
+#hr2 {
+    border: 0;
+    height: 5px; 
+    width: 400px;
+    margin: 10px 0;
+    background-image: linear-gradient(
+      to right, 
+      transparent, 
+      #6124ed, /* Center color of the line */
+      transparent
+    );
+}
+
+/* Professional Summary */
+.professional_summary {
+    display: inline-block;
+    padding: 0 10px 10px 10px;
+    width: 100%;
+    height: fit-content;
+}
+
+.professional_summary p {
+    color: #fff;
+    font-size: 16px;
+    margin-top: 10px;
+}
+
+/* Technical Skills */
+.skills {
+    display: block;
+    padding: 5px;
+}
+
+/* Heading */
+.skills h4 {
+    color: #fff;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+/* Skills List */
+.skills_list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 5px;
+}
+
+
+.first_line {
+    display: flex;
+    gap: 15px;
+}
+
+/* html button */
+.skill1 {
+    padding: 10px 15px;
+    font-size: 16px;
+    font-weight: 700;
+    border-radius: 25px;
+    background: #090d2c;
+    color: #fff;
+    border: 2px solid #6124ed;
+}
+
+.skill1:hover {
+    background: #ff4545;
+    color: #fff;
+    transition: all 0.3s ease-in-out;
+    border: 2px solid #ff4545;
+    transform: scale(1.10);
+}
+
+/* css button */
+.skill2 {
+    padding: 10px 15px;
+    font-size: 16px;
+    font-weight: 700;
+    border-radius: 25px;
+    background: #090d2c;
+    color: #fff;
+    border: 2px solid #6124ed;
+}
+
+.skill2:hover {
+    background: #006aff;
+    color: #fff;
+    transition: all 0.3s ease-in-out;
+    border: 2px solid #006aff;
+    transform: scale(1.10);
+}
+
+/* javascript button */
+.skill3 {
+    padding: 10px 15px;
+    font-size: 16px;
+    font-weight: 700;
+    border-radius: 25px;
+    background: #090d2c;
+    color: #fff;
+    border: 2px solid #6124ed;
+}
+
+.skill3:hover {
+    background: rgba(239, 191, 4, 1);
+    color: #fff;
+    transition: all 0.3s ease-in-out;
+    border: 2px solid rgba(239, 191, 4, 1);
+    transform: scale(1.10);
+}
+
+/* bootstrap button */
+.skill4 {
+    padding: 10px 15px;
+    font-size: 16px;
+    font-weight: 700;
+    border-radius: 25px;
+    background: #090d2c;
+    color: #fff;
+    border: 2px solid #6124ed;
+}
+
+.skill4:hover {
+    background: #6124ed;
+    color: #fff;
+    transition: all 0.3s ease-in-out;
+    border: 2px solid #6124ed;
+    transform: scale(1.10);
+}
+
+/* react button */
+.skill5 {
+    padding: 10px 15px;
+    font-size: 16px;
+    font-weight: 700;
+    border-radius: 25px;
+    background: #090d2c;
+    color: #fff;
+    border: 2px solid #6124ed;
+}
+
+.skill5:hover {
+    background: #00dbde;
+    color: #fff;
+    transition: all 0.3s ease-in-out;
+    border: 2px solid #00dbde;
+    transform: scale(1.10);
+}
+
+.second_line {
+    display: flex;
+    gap: 15px;
+}
+
+/* git button */
+.skill6 {
+    padding: 10px 15px;
+    font-size: 16px;
+    font-weight: 700;
+    border-radius: 25px;
+    background: #090d2c;
+    color: #fff;
+    border: 2px solid #6124ed;
+}
+
+.skill6:hover {
+    background: lightsalmon;
+    color: #fff;
+    transition: all 0.3s ease-in-out;
+    border: 2px solid lightsalmon;
+    transform: scale(1.10);
+}
+
+/* github button */
+.skill7 {
+    padding: 10px 15px;
+    font-size: 16px;
+    font-weight: 700;
+    border-radius: 25px;
+    background: #090d2c;
+    color: #fff;
+    border: 2px solid #6124ed;
+}
+
+.skill7:hover {
+    background: lightslategrey;
+    color: #fff;
+    transition: all 0.3s ease-in-out;
+    border: 2px solid lightslategrey;
+    transform: scale(1.10);
+}
+
+/* vercel button */
+.skill8 {
+    padding: 10px 15px;
+    font-size: 16px;
+    font-weight: 700;
+    border-radius: 25px;
+    background: #090d2c;
+    color: #fff;
+    border: 2px solid #6124ed;
+}
+
+.skill8:hover {
+    background: orchid;
+    color: #fff;
+    transition: all 0.3s ease-in-out;
+    border: 2px solid orchid;
+    transform: scale(1.10);
+}
+
+/* ==== Projects Section ==== */
+.project_section {
+    width: 100%;
+    height: fit-content;
+    padding: 5px 10px 0 10px;
+}
+
+.projects {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    width: 100%;
+    height: fit-content;
+    padding-top: 5px;
+}
+
+/* project 1 */
+.project1 {
+    display: inline-block;
+    border-radius: 15px;
+    border: none;
+    background: #101b49;
+    padding-bottom: 10px;
+}
+
+.project1 img {
+    width: 270px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.name {
+    color: #fff;
+    font-size: 16px;
+    font-weight: 600;
+    padding-left: 5px;
+    padding-bottom: 5px;
+}
+
+.desc {
+    color: #fff;
+    font-size: 14px;
+    padding-left: 5px;
+    padding-bottom: 5px;
+}
+
+.tech-stack {
+    color: #fff;
+    font-size: 14px;
+    padding-left: 5px;
+    padding-bottom: 5px;
+}
+
+.live-demo {
+    color: #006aff;
+    text-decoration: none;
+    padding-left: 5px;
+    padding-bottom: 5px;
+}
+
+.project1:hover {
+    transform: scale(1.05);
+    transition: all 0.3s ease-in-out;
+    border: 2px solid #6124ed;
+}
+
+/* project 2 */
+.project2 {
+    display: inline-block;
+    border-radius: 15px;
+    border: none;
+    background: #101b49;
+    padding-bottom: 10px;
+}
+
+.project2 img {
+    width: 270px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.name {
+    color: #fff;
+    font-size: 16px;
+    font-weight: 600;
+    padding-left: 5px;
+    padding-bottom: 5px;
+}
+
+.desc {
+    color: #fff;
+    font-size: 14px;
+    padding-left: 5px;
+    padding-bottom: 5px;
+}
+
+.tech-stack {
+    color: #fff;
+    font-size: 14px;
+    padding-left: 5px;
+    padding-bottom: 5px;
+}
+
+.live-demo {
+    color: #006aff;
+    text-decoration: none;
+    padding-left: 5px;
+    padding-bottom: 5px;
+}
+
+.project2:hover {
+    transform: scale(1.05);
+    transition: all 0.3s ease-in-out;
+    border: 2px solid #6124ed;
+}
+
+/* project 3 */
+.project3 {
+    display: inline-block;
+    border-radius: 15px;
+    border: none;
+    background: #101b49;
+    padding-bottom: 10px;
+}
+
+.project3 img {
+    width: 280px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.name {
+    color: #fff;
+    font-size: 16px;
+    font-weight: 600;
+    padding-left: 5px;
+    padding-bottom: 5px;
+}
+
+.desc {
+    color: #fff;
+    font-size: 14px;
+    padding-left: 5px;
+    padding-bottom: 5px;
+}
+
+.tech-stack {
+    color: #fff;
+    font-size: 14px;
+    padding-left: 5px;
+    padding-bottom: 5px;
+}
+
+.live-demo {
+    color: #006aff;
+    text-decoration: none;
+    padding-left: 5px;
+    padding-bottom: 5px;
+}
+
+.project3:hover {
+    transform: scale(1.05);
+    transition: all 0.3s ease-in-out;
+    border: 2px solid #6124ed;
 }
