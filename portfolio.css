@@ -198,6 +198,7 @@ hr {
     );
 }
 
+/* profile info */
 .profile_info {
     padding: 0 20px;
     width: 100%;
@@ -210,6 +211,7 @@ hr {
     font-size: 18px;
 }
 
+/* social links */
 .social_links {
     display: flex;
     justify-content: center;
@@ -333,7 +335,6 @@ hr {
     padding: 5px;
 }
 
-/* Heading */
 .skills h4 {
     color: #fff;
     font-size: 20px;
@@ -536,6 +537,7 @@ hr {
     padding-bottom: 10px;
 }
 
+/* project image */
 .project1 img {
     width: 270px;
     height: 100px;
@@ -543,6 +545,7 @@ hr {
     border-radius: 15px;
 }
 
+/* project name */
 .name {
     color: #fff;
     font-size: 16px;
@@ -551,6 +554,7 @@ hr {
     padding-bottom: 5px;
 }
 
+/* project description */
 .desc {
     color: #fff;
     font-size: 14px;
@@ -558,6 +562,7 @@ hr {
     padding-bottom: 5px;
 }
 
+/* tech stack */
 .tech-stack {
     color: #fff;
     font-size: 14px;
@@ -565,6 +570,7 @@ hr {
     padding-bottom: 5px;
 }
 
+/* live demo link */
 .live-demo {
     color: #006aff;
     text-decoration: none;
@@ -587,6 +593,7 @@ hr {
     padding-bottom: 10px;
 }
 
+/* projec image */
 .project2 img {
     width: 270px;
     height: 100px;
@@ -594,6 +601,7 @@ hr {
     border-radius: 15px;
 }
 
+/* project name */
 .name {
     color: #fff;
     font-size: 16px;
@@ -602,6 +610,7 @@ hr {
     padding-bottom: 5px;
 }
 
+/* project description */
 .desc {
     color: #fff;
     font-size: 14px;
@@ -609,6 +618,7 @@ hr {
     padding-bottom: 5px;
 }
 
+/* tech stack */
 .tech-stack {
     color: #fff;
     font-size: 14px;
@@ -616,6 +626,7 @@ hr {
     padding-bottom: 5px;
 }
 
+/* live demo link */
 .live-demo {
     color: #006aff;
     text-decoration: none;
@@ -638,6 +649,7 @@ hr {
     padding-bottom: 10px;
 }
 
+/* project image */
 .project3 img {
     width: 280px;
     height: 100px;
@@ -645,6 +657,7 @@ hr {
     border-radius: 15px;
 }
 
+/* project name */
 .name {
     color: #fff;
     font-size: 16px;
@@ -653,6 +666,7 @@ hr {
     padding-bottom: 5px;
 }
 
+/* project description */
 .desc {
     color: #fff;
     font-size: 14px;
@@ -660,6 +674,7 @@ hr {
     padding-bottom: 5px;
 }
 
+/* tech stack */
 .tech-stack {
     color: #fff;
     font-size: 14px;
@@ -667,6 +682,7 @@ hr {
     padding-bottom: 5px;
 }
 
+/* live demo link */
 .live-demo {
     color: #006aff;
     text-decoration: none;
